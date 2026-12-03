@@ -14,7 +14,7 @@ on:
 jobs:
   transform:
     timeout-minutes: 120
-    runs-on: ubuntu-18.04
+    runs-on: ubuntu-latest
     permissions:
       contents: write
       actions: write
@@ -28,7 +28,7 @@ jobs:
         fetch-depth: 1
     - uses: actions/setup-python@v2
       with:
-        python-version: '3.9'
+        python-version: '3.15'
     - name: Install dependencies
       run: |
         sudo apt-get update
